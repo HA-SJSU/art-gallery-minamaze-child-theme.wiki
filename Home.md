@@ -19,7 +19,12 @@ Materials Needed to Download:
 ### Installing [XAMPP](https://www.apachefriends.org/download.html)
 
 ### Installing WordPress
-[WordPress config file](https://codex.wordpress.org/Editing_wp-config.php)
+To install [WordPress](https://wordpress.org/download/) you'll need to go to their site and download their zipped file. After installing the zipped file, unzip the files into 
+Windows:
+`xampp < htdocs `
+Mac:
+`xampp < htdocs `
+
 #### Installing On Windows
 #### Installing on Macs
 
