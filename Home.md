@@ -19,6 +19,7 @@ Materials Needed to Download:
 ### Installing [XAMPP](https://www.apachefriends.org/download.html)
 
 ### Installing WordPress
+[WordPress config file](https://codex.wordpress.org/Editing_wp-config.php)
 #### Installing On Windows
 #### Installing on Macs
 
