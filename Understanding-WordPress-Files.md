@@ -1,0 +1,1 @@
+WordPress has a few files to be aware of to get started with creating a theme.
