@@ -4,7 +4,7 @@ This is where we try to setup the environment and implement similar to this draf
 [Art Gallery Vision](https://www.figma.com/file/CYcfVtCnsI8YYQMaIR7xuoVE/SJSU-Art-Gallery?node-id=26%3A17)
 
 ## Setting Up Your Environment
-To use the environment, you'll have to download quite a few things before having something look similar to what is hosted at [SJSU Art Gallery](gallery.sjsu.edu). A development environment, plugins, and the parent theme used by the site.
+To use the environment, you'll have to download quite a few things before having something look similar to what is hosted at [SJSU Art Gallery](http://events.ha.sjsu.edu/art/). A development environment, plugins, and the parent theme used by the site.
 
 Materials Needed to Download:
 * [XAMPP](https://www.apachefriends.org/download.html) or [Local Fly Wheel](https://localbyflywheel.com/) (I recommend Local Fly Wheel because the setup is mostly done for you)
