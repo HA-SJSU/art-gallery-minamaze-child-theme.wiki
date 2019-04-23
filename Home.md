@@ -7,7 +7,7 @@ This is where we try to setup the environment and implement similar to this draf
 To use the environment, you'll have to download quite a few things before having something look similar to what is hosted at [SJSU Art Gallery](gallery.sjsu.edu). A development environment, plugins, and the parent theme used by the site.
 
 Materials Needed to Download:
-* [XAMPP](https://www.apachefriends.org/download.html) or [Local Fly Wheel](https://localbyflywheel.com/)
+* [XAMPP](https://www.apachefriends.org/download.html) or [Local Fly Wheel](https://localbyflywheel.com/) I recommend Local Fly Wheel because the setup is mostly done for you
 * [WordPress](https://wordpress.org/download/)
 * Plugins
   1. [Events Manager](https://wordpress.org/plugins/events-manager/)
@@ -40,6 +40,14 @@ Sometimes when downloading, you may have to inject XAMPP from the drive and all 
 To install on Windows, you download from the XAMPP page and run the executable. Then you may choose where to install XAMPP.
 
 ~~ **NOTE:** You'll need to make an empty database for WordPress. Start the Apache and MySql in your XAMPP application in manage servers - or, click all. Then open any browser of your choose and type `localhost/phpmyadmin`. From there create a new database called `wordpress`. Now you're ready for the Wordpress installation. ~~
+
+***
+
+### Installing [Local Fly Wheel](https://getflywheel.com/layout/local-wordpress-development-environment-how-to/)
+Refer to this page:   
+[https://getflywheel.com/layout/local-wordpress-development-environment-how-to/](https://getflywheel.com/layout/local-wordpress-development-environment-how-to/)
+
+
 
 ***
 
