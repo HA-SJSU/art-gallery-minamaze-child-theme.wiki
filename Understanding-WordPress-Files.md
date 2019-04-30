@@ -1,5 +1,5 @@
 # Understanding WordPress Files
-WordPress has a few files to be aware of to get started with creating a theme. Usually you only modify the files INSIDE the `wp-content` folder. The folder we'll mainly be modifying would be inside the `theme` folder. If you're creating a plugin (and have the time to create one), you would be using the plugins folder. Anyways, for now just use the themes. When navigating to the themes folder, you'll see WordPress has given you a few default folders - such as, twentysixteen or twentyseventeen. You can refer to this site for documentation: https://developer.wordpress.org/themes/    
+WordPress has a few files to be aware of to get started with creating a theme. Usually you only modify the files INSIDE the `wp-content` folder. The folder we'll mainly be modifying would be inside the `theme` folder. If you're creating a plugin (and have the time to create one), you would be using the plugins folder. Anyways, for now just use the themes. When navigating to the themes folder, you'll see WordPress has given you a few default folders - such as, twentysixteen or twentyseventeen. You can refer to this site for documentation: [https://developer.wordpress.org/themes/](https://developer.wordpress.org/themes/).    
 
 ***
 ## Creating a child-theme
@@ -35,3 +35,8 @@ Description: Minamaze the free version of the multi-purpose professional theme (
 Template: minamaze
 */
 ```
+
+### Theme Customization for the User
+[Theme Customization API](https://codex.wordpress.org/Theme_Customization_API)
+[Developer Customize API ](https://developer.wordpress.org/themes/customize-api/)
+
